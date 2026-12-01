@@ -20,6 +20,7 @@ body {
     /*margin: 0 auto;
     padding: 16px;*/
     background-color: #e5ddc5; /* beige más oscuro */
+    object-fit: cover;
 }
 
 /* HERO */

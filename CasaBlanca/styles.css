@@ -162,6 +162,7 @@ footer {
     }
 
     /*He puesto la letra más pequeña para que se vea todo mejor, alineo todo al centro y cambiamos a formato vertical*/
+    
     .menu{
         flex-direction: column;
         align-items: center;

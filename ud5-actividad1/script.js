@@ -81,6 +81,73 @@ btn7.addEventListener('click', () => {
     console.log('El boton 7 funciona');
     let millas = Number(prompt('Introduce el numero de millas: '));
     //CALCULAR MILLAS MARINAS EN METROS UNA MILLA MARINA SON 1852METROS
-    let metros = millas* 1852;
+    let metros = millas * 1852;
     mnsj.textContent = 'En metros es: ' + metros;    
+});
+
+//EJERCICIO 8
+btn8.addEventListener('click', () => {
+    console.log('El boton 8 funciona');
+    let num1 = Number(prompt('Introduce el primer numero '));
+    let num2 = Number(prompt('Introduce el segundo numero '));
+    mnsj.textContent = 'El primer numero es: ' + Math.max(num1, num2) + ' | El segundo numero es: ' + Math.min(num1, num2);    
+});
+
+//EJERCICIO 9
+btn9.addEventListener('click', () => {
+    console.log('El boton 9 funciona');
+    let num1 = Number(prompt('Introduce el primer numero '));
+    let num2 = Number(prompt('Introduce el segundo numero '));
+    if(num1 > num2){
+        mnsj.textContent = 'El numero mayor es: ' + num1;
+    } else if (num2 > num1){
+        mnsj.textContent = 'El numero mayor es: ' + num2;
+    } else{
+        mnsj.textContent = 'Los numero son iguales';
+    }    
+});
+
+//EJERCICIO 10
+btn10.addEventListener('click', () => {
+    console.log('El boton 10 funciona');
+    let num1 = Number(prompt('Introduce el primer numero '));
+    let num2 = Number(prompt('Introduce el segundo numero '));
+    let num3 = Number(prompt('Introduce el tercer numero '));
+     mnsj.textContent = 'El numero mayor es: ' + Math.max(num3,Math.max(num1, num2));
+});
+
+//EJERCICIO 11
+btn11.addEventListener('click', () => {
+    console.log('El boton 11 funciona');
+    let num1 = Number(prompt('Introduce el primer numero '));
+    let num2 = Number(prompt('Introduce el segundo numero '));
+    let suma = (num1+num2);
+    let resta = num1-num2;
+    let producto = num1*num2;
+    if(num1 > 0 && num2 > 0){
+        let division = num1/num2;
+        mnsj.textContent = 'La suma es: ' + suma + ' | La resta es: ' + resta + ' | El producto es: ' + producto + ' | La divison es: ' + division;    
+
+    } else {
+        mnsj.textContent = 'No se puede dividir por 0.';
+    }
+});
+
+//EJERCICIO 12
+btn12.addEventListener('click', () => {
+    console.log('El boton 12 funciona');
+    let num1 = Number(prompt('Introduce el primer numero '));
+    let num2 = Number(prompt('Introduce el segundo numero '));
+     mnsj.textContent = 'El numero mayor es: ' + Math.max(num1, num2);
+});
+
+//EJERCICIO 13
+btn12.addEventListener('click', () => {
+    console.log('El boton 13 funciona');
+    let num1 = Number(prompt('Introduce el numero '));
+    if(num1 >= 0 ){
+        mnsj.textContent = 'El numero es positivo.';
+    } else {
+     mnsj.textContent = 'El numero es negativo.';
+}
 });
